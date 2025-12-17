@@ -1,22 +1,22 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/11.8.1/firebase-app.js";
-import { getAuth, createUserWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, GithubAuthProvider, TwitterAuthProvider } from "https://www.gstatic.com/firebasejs/11.8.1/firebase-auth.js";
+// import { initializeApp } from "https://www.gstatic.com/firebasejs/11.8.1/firebase-app.js";
+// import { getAuth, createUserWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, GithubAuthProvider, TwitterAuthProvider } from "https://www.gstatic.com/firebasejs/11.8.1/firebase-auth.js";
 
 
-const firebaseConfig = {
-    apiKey: "AIzaSyDFgLpwsFYGaSI6lGqo4cyjcWnj-tnHEac",
-    authDomain: "keep-f19e1.firebaseapp.com",
-    projectId: "keep-f19e1",
-    storageBucket: "keep-f19e1.firebasestorage.app",
-    messagingSenderId: "720117879667",
-    appId: "1:720117879667:web:d850a0d60b0b0f29e7ab06"
-};
+// const firebaseConfig = {
+//     apiKey: "AIzaSyDFgLpwsFYGaSI6lGqo4cyjcWnj-tnHEac",
+//     authDomain: "keep-f19e1.firebaseapp.com",
+//     projectId: "keep-f19e1",
+//     storageBucket: "keep-f19e1.firebasestorage.app",
+//     messagingSenderId: "720117879667",
+//     appId: "1:720117879667:web:d850a0d60b0b0f29e7ab06"
+// };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const provider = new GoogleAuthProvider();
-const githubProvider = new GithubAuthProvider();
-const twitterProvider = new TwitterAuthProvider();
+// // Initialize Firebase
+// const app = initializeApp(firebaseConfig);
+// const auth = getAuth(app);
+// const provider = new GoogleAuthProvider();
+// const githubProvider = new GithubAuthProvider();
+// const twitterProvider = new TwitterAuthProvider();
 
 
 const toast = (message, bgColor = "red", color = "white", fontWeight = "bold" , marginTop = "50px", borderRadius = "50px") => {
